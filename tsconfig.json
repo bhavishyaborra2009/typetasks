@@ -1,6 +1,7 @@
 {
   "compilerOptions": {
-    "module": "nodenext",
+    "module": "es6",
+    "moduleResolution": "bundler",
     "target": "esnext",
     "types": [],
     "sourceMap": true,
