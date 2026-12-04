@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daymark Tasks</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">MY FOCUS BOARD</p>
+          <h1>Daymark</h1>
+        </div>
+        <span id="task-count" class="task-count">0 tasks</span>
+      </header>
+
+      <form id="task-form" class="task-form">
+        <label class="sr-only" for="title">Task title</label>
+        <input id="title" name="title" type="text" placeholder="What needs doing?" autocomplete="off" />
+        <button type="submit">Add task</button>
+      </form>
+
+      <nav class="filters" aria-label="Filter tasks">
+        <button class="filter active" type="button" data-status="all">All</button>
+        <button class="filter" type="button" data-status="todo">To do</button>
+        <button class="filter" type="button" data-status="in-progress">In progress</button>
+        <button class="filter" type="button" data-status="done">Done</button>
+      </nav>
+
+      <ul id="task-list" class="task-list" aria-live="polite"></ul>
+    </main>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
